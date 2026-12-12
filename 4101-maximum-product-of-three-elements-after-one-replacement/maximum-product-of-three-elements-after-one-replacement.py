@@ -15,9 +15,6 @@ class Solution(object):
             elif abs(nums[i]) > max_two:
                 max_two = abs(nums[i])
         
-        print(max_one)
-        print(max_two)
-        
         if max_one == 0 or max_two == 0:
             return 0
         else:
