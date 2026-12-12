@@ -14,9 +14,6 @@ class Solution(object):
                 max_one = abs(nums[i])
             elif abs(nums[i]) > max_two:
                 max_two = abs(nums[i])
-        
-        if max_one == 0 or max_two == 0:
-            return 0
-        else:
-            return max_one * max_two * 100000
+    
+        return max_one * max_two * 100000
         
