@@ -6,14 +6,6 @@ class Solution(object):
         :rtype: bool
         """
         len_s = len(s)
-        len_words = 0
-
-        for i in words:
-            len_words += len(i)
-
-        if len_s > len_words:
-            return False
-
         covered = 0
 
         for i in words:
@@ -26,6 +18,6 @@ class Solution(object):
                 else:
                     covered += len_cur 
                     if covered == len_s:
-                        break
+                        return True
         
-        return True
+        return False
